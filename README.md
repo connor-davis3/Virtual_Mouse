@@ -1,6 +1,6 @@
 # Virtual Hand Mouse
 
-A low-latency, two-handed computer-vision mouse controller built with **MediaPipe Hand Landmarker**, **OpenCV**, and **Win32 APIs**. Designed for real-world desktop ergonomics, it decouples cursor aiming from click/scroll actions to eliminate the "Midas touch" cursor drift common in single-hand webcam controllers.
+A two-handed computer-vision mouse controller built with **MediaPipe Hand Landmarker**, **OpenCV**, and **Win32 APIs**. Designed for real-world desktop ergonomics, it decouples cursor aiming from click/scroll actions to eliminate cursor drift common in single-hand webcam controllers.
 
 ![Demo Placeholder](docs/demo.gif)
 > *Tip: Replace `docs/demo.gif` with a 15-second screen capture showing the OpenCV overlay alongside browser navigation and scrolling.*
