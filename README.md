@@ -52,7 +52,7 @@ A two-handed computer-vision mouse controller built with **MediaPipe Hand Landma
 ### 1. System Requirements
 * **Operating System:** Windows 10 or Windows 11 (recommended for native Win32 multi-monitor enumeration, `SendInput` wheel scrolling, and window-click protection; falls back to PyAutoGUI on macOS/Linux)
 * **Python:** Python 3.9 – 3.12 (`64-bit`)
-* **Camera:** Standard built-in or external USB webcam (`640x480` at `30–60 FPS`)
+* **Camera:** Standard built-in or external USB webcam (`640x480` at `30–60 FPS`). Designed to view hands from above.
 
 ### 2. Clone the Repository
 Open PowerShell, Command Prompt, or Git Bash and run:
